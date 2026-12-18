@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeetingAI</string>
+    <string name="tagline">Your meetings, summarised.</string>
+    <string name="email">E-mail</string>
+    <string name="password">Password (8 characters minimum)</string>
+    <string name="login">Sign in</string>
+    <string name="register">Create account</string>
+    <string name="settings">Server address</string>
+    <string name="ok">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="open_docs">Test in browser</string>
+    <string name="record_start">● Record the meeting</string>
+    <string name="record_stop">■ Stop recording</string>
+    <string name="recording">Recording. Keep the app open.</string>
+    <string name="analyze_recording">Analyse the recording</string>
+    <string name="delete_recording">Delete the recording</string>
+    <string name="import_audio">Import an audio file</string>
+    <string name="transcript_hint">Or paste the transcript</string>
+    <string name="import_text">Import .txt</string>
+    <string name="analyze_text">Analyse the text</string>
+    <string name="history">History</string>
+    <string name="logout">Sign out</string>
+    <string name="search">Search</string>
+    <string name="empty">No meeting.</string>
+    <string name="decisions">Decisions</string>
+    <string name="tasks">Tasks</string>
+    <string name="to_check">To check</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="send_mail">E-mail</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Delete this meeting?</string>
+    <string name="rating">Your rating (kept on this phone)</string>
+    <string name="nothing">Nothing was identified.</string>
+    <string name="owner_due">Owner: %1$s\nDue: %2$s</string>
+    <string name="unknown">not specified</string>
+    <string name="quote_found">✓ Quote found</string>
+    <string name="quote_missing">⚠ To check</string>
+    <string name="copied">Minutes copied.</string>
+    <string name="deleted">Meeting deleted.</string>
+    <string name="saved">Address saved.</string>
+    <string name="unchanged">Address unchanged.</string>
+    <string name="no_app">No app available.</string>
+    <string name="error_connection">Cannot connect. Check the server and its address.</string>
+    <string name="error_generic">Something went wrong.</string>
+    <string name="error_fields">A valid e-mail and an 8-character password are required.</string>
+    <string name="error_short">Text too short (30 characters minimum).</string>
+    <string name="error_format">Unsupported audio format.</string>
+    <string name="error_size">File too large.</string>
+    <string name="error_mic">Cannot use the microphone.</string>
+    <string name="login_first">Sign in, then share the text again.</string>
+    <string-array name="sections">
+        <item>Summary</item>
+        <item>Decisions</item>
+        <item>Tasks</item>
+        <item>Transcript</item>
+    </string-array>
+</resources>

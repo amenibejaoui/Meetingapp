@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="20dp" android:clipToPadding="false">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" />
+<TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="0"><TableRow><TextView android:text="@string/decisions" android:padding="6dp" /><TextView android:id="@+id/decisionCount" android:textStyle="bold" android:padding="6dp" /></TableRow><TableRow><TextView android:text="@string/tasks" android:padding="6dp" /><TextView android:id="@+id/taskCount" android:textStyle="bold" android:padding="6dp" /></TableRow><TableRow><TextView android:text="@string/to_check" android:padding="6dp" /><TextView android:id="@+id/checkCount" android:textStyle="bold" android:padding="6dp" /></TableRow></TableLayout>
+<Spinner android:id="@+id/sections" style="@style/Field" />
+<TextView android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textIsSelectable="true" android:paddingTop="12dp" />
+<LinearLayout android:id="@+id/taskList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/rating" />
+<RatingBar android:id="@+id/rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:stepSize="1" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><Button android:id="@+id/copyButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:text="@string/copy" />
+<Button android:id="@+id/shareButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:text="@string/share" /></LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><Button android:id="@+id/mailButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:text="@string/send_mail" />
+<Button android:id="@+id/deleteButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:text="@string/delete" /></LinearLayout>
+<ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone" />
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeetingAI</string>
+    <string name="tagline">Vos réunions, résumées.</string>
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe (8 caractères minimum)</string>
+    <string name="login">Se connecter</string>
+    <string name="register">Créer un compte</string>
+    <string name="settings">Adresse du serveur</string>
+    <string name="ok">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="open_docs">Tester dans le navigateur</string>
+    <string name="record_start">● Enregistrer la réunion</string>
+    <string name="record_stop">■ Arrêter l’enregistrement</string>
+    <string name="recording">Enregistrement en cours. Gardez l’application ouverte.</string>
+    <string name="analyze_recording">Analyser l’enregistrement</string>
+    <string name="delete_recording">Supprimer l’enregistrement</string>
+    <string name="import_audio">Importer un fichier audio</string>
+    <string name="transcript_hint">Ou collez la transcription</string>
+    <string name="import_text">Importer .txt</string>
+    <string name="analyze_text">Analyser le texte</string>
+    <string name="history">Historique</string>
+    <string name="logout">Déconnexion</string>
+    <string name="search">Rechercher</string>
+    <string name="empty">Aucune réunion.</string>
+    <string name="decisions">Décisions</string>
+    <string name="tasks">Tâches</string>
+    <string name="to_check">À vérifier</string>
+    <string name="copy">Copier</string>
+    <string name="share">Partager</string>
+    <string name="send_mail">E-mail</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_question">Supprimer cette réunion ?</string>
+    <string name="rating">Votre note (gardée sur ce téléphone)</string>
+    <string name="nothing">Rien n’a été identifié.</string>
+    <string name="owner_due">Responsable : %1$s\nÉchéance : %2$s</string>
+    <string name="unknown">non précisé</string>
+    <string name="quote_found">✓ Citation retrouvée</string>
+    <string name="quote_missing">⚠ À vérifier</string>
+    <string name="copied">Compte rendu copié.</string>
+    <string name="deleted">Réunion supprimée.</string>
+    <string name="saved">Adresse enregistrée.</string>
+    <string name="unchanged">Adresse inchangée.</string>
+    <string name="no_app">Aucune application disponible.</string>
+    <string name="error_connection">Connexion impossible. Vérifiez le serveur et son adresse.</string>
+    <string name="error_generic">Une erreur est survenue.</string>
+    <string name="error_fields">E-mail valide et mot de passe de 8 caractères requis.</string>
+    <string name="error_short">Texte trop court (30 caractères minimum).</string>
+    <string name="error_format">Format audio non pris en charge.</string>
+    <string name="error_size">Fichier trop volumineux.</string>
+    <string name="error_mic">Impossible d’utiliser le micro.</string>
+    <string name="login_first">Connectez-vous puis partagez à nouveau le texte.</string>
+    <string-array name="sections">
+        <item>Résumé</item>
+        <item>Décisions</item>
+        <item>Tâches</item>
+        <item>Transcription</item>
+    </string-array>
+</resources>
