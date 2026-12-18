@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+openai
+pydantic
+httpx
+pytest
+psycopg[binary]
