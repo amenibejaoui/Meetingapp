@@ -50,6 +50,13 @@
     <string name="error_size">Fichier trop volumineux.</string>
     <string name="error_mic">Impossible d’utiliser le micro.</string>
     <string name="login_first">Connectez-vous puis partagez à nouveau le texte.</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="error_mismatch">Les mots de passe ne correspondent pas.</string>
+    <string name="error_email">Adresse e-mail invalide.</string>
+    <string name="error_password">8 caractères minimum.</string>
+    <string name="no_account">Pas de compte ? Créer un compte</string>
+    <string name="have_account">J’ai déjà un compte</string>
     <string-array name="sections">
         <item>Résumé</item>
         <item>Décisions</item>

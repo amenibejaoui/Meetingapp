@@ -50,6 +50,13 @@
     <string name="error_size">File too large.</string>
     <string name="error_mic">Cannot use the microphone.</string>
     <string name="login_first">Sign in, then share the text again.</string>
+    <string name="register_title">Create an account</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="error_mismatch">Passwords do not match.</string>
+    <string name="error_email">Invalid e-mail address.</string>
+    <string name="error_password">8 characters minimum.</string>
+    <string name="no_account">No account? Create one</string>
+    <string name="have_account">I already have an account</string>
     <string-array name="sections">
         <item>Summary</item>
         <item>Decisions</item>

@@ -24,9 +24,19 @@ class LoginActivity : BaseActivity() {
             }
         }
 
+    // Retour de RegisterActivity : le compte est créé, on entre dans l'application
+    private val registerLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            if (result.resultCode == RESULT_OK && session.token != null) openMain()
+        }
+
     // Écouteur sous forme de classe privée
     private inner class RegisterListener : View.OnClickListener {
-        override fun onClick(v: View) = authenticate(register = true)
+        override fun onClick(v: View) {
+            val intent = Intent(this@LoginActivity, RegisterActivity::class.java)
+            intent.putExtra(RegisterActivity.EXTRA_EMAIL, binding.email.text.toString().trim())
+            registerLauncher.launch(intent)
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -38,14 +48,14 @@ class LoginActivity : BaseActivity() {
         binding = ActivityLoginBinding.inflate(layoutInflater)
         show(binding.root)
         binding.loginButton.setOnClickListener(this::onLoginClicked) // référence de méthode
-        binding.registerButton.setOnClickListener(RegisterListener())
+        binding.registerLink.setOnClickListener(RegisterListener())
         // Android 17 : accès au serveur sur le réseau local
         if (Build.VERSION.SDK_INT >= 37) {
             requestPermissions(arrayOf("android.permission.ACCESS_LOCAL_NETWORK"), 1)
         }
     }
 
-    private fun onLoginClicked(view: View) = authenticate(register = false)
+    private fun onLoginClicked(view: View) = login()
 
     /** Déclaré dans le XML avec android:onClick. */
     fun onOpenSettings(view: View) {
@@ -54,7 +64,7 @@ class LoginActivity : BaseActivity() {
         settingsLauncher.launch(intent)
     }
 
-    private fun authenticate(register: Boolean) {
+    private fun login() {
         val email = binding.email.text.toString().trim()
         val password = binding.password.text.toString()
         if (!Patterns.EMAIL_ADDRESS.matcher(email).matches() || password.length < 8) {
@@ -62,7 +72,7 @@ class LoginActivity : BaseActivity() {
             return
         }
         val api = session.api()
-        background { api.authenticate(register, email, password) }
+        background { api.authenticate(false, email, password) }
     }
 
     override fun onSuccess(value: Any) {
@@ -79,6 +89,6 @@ class LoginActivity : BaseActivity() {
         if (!::binding.isInitialized) return
         binding.progress.visibility = if (busy) View.VISIBLE else View.GONE
         binding.loginButton.isEnabled = !busy
-        binding.registerButton.isEnabled = !busy
+        binding.registerLink.isEnabled = !busy
     }
 }
